@@ -27,12 +27,12 @@ A standalone, client-side C++ `.asi` port of the custom player title feature fro
 1. Download `Ultimate-ASI-Loader-NoPDB_x64.zip` from the [Ultimate ASI Loader Releases](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases) page, extract `dinput8.dll`, and place it into your Tekken 8 binaries folder:
 
    ```
-   <SteamLibrary>\steamapps\common\TEKKEN 8\Polaris\Binaries\Win64\
+   <SteamLibrary>\steamapps\common\TEKKEN 8\Polaris\Binaries\Win64
    ```
 
    *(If `dinput8.dll` is already used by another mod, it can be renamed to `version.dll`, `winmm.dll`, `dsound.dll`, `dxgi.dll`, `d3d12.dll`, or `xinput1_4.dll`.)*
 
-2. Download the latest `TekkenCustomTitle.asi` from the **Releases** page and place it in the same `Win64` folder (or a `scripts\` / `plugins\` subfolder supported by Ultimate ASI Loader).
+2. Download the latest `TekkenCustomTitle.asi` from the **Releases** page and place it in the same `Win64` folder (or a `scripts` / `plugins` subfolder supported by Ultimate ASI Loader).
 
 3. Launch **Tekken 8**. On first launch, follow the shortcut setup prompt and press your configured menu shortcut (default `L-Ctrl + F5`) to set up your presets and enable the mod.
 
