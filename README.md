@@ -52,7 +52,7 @@ A standalone, client-side C++ `.asi` port of the custom player title feature fro
 
 ### Prerequisites
 
-* [**Visual Studio 2022 or 2026**](https://visualstudio.microsoft.com/downloads/) with the **Desktop development with C++** workload (`v143` toolset, Windows 10/11 SDK, **C++17** or newer)
+* [**Visual Studio 2022 or newer**](https://visualstudio.microsoft.com/downloads/) with the **Desktop development with C++** workload (`v143` toolset, Windows 10/11 SDK, **C++17** or newer)
 
 * [**Dumper-7**](https://github.com/Encryqed/Dumper-7) (to generate your own `CppSDK` headers for Tekken 8)
 
