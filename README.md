@@ -44,7 +44,7 @@ A standalone, client-side C++ `.asi` port of the custom player title feature fro
 
 ## Uninstallation
 
-1. Delete `TekkenCustomTitle.asi` and the auto-generated `TekkenCustomTitle.ini` from your `Win64` (or `scripts\` / `plugins\`) folder.
+1. Delete `TekkenCustomTitle.asi` and the auto-generated `TekkenCustomTitle.ini` from your `Win64` (or `scripts` / `plugins`) folder.
 
 2. Only remove `dinput8.dll` (or your renamed ASI loader DLL) if you do not have any other ASI mods installed.
 
