@@ -82,6 +82,11 @@ Place the following libraries in your project's include/library paths:
 
 6. Press `Ctrl + Shift + B` to build `TekkenCustomTitle.asi`.
 
+## Other Tekken 8 ASI Mods
+
+* [**Tekken 8 HUD Disabler (ASI)**](https://github.com/corkgp/TK8-HudDisabler-ASI) — Hide or toggle individual Battle HUD, Replay, Loading Screen, and Character Select UI elements and announcer lines.
+* [**Tekken 8 Tranquility (ASI)**](https://github.com/corkgp/TK8-Tranquility-ASI) — Hide player names, ranks, title plates, Tekken Prowess, win streaks, and post-match rank UI.
+
 ## Credits
 
 * [**Koenji**](https://tekkenmods.com/mod/4021) — Original *ExtraSettings* UE4SS mod (custom player title feature)
