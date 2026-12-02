@@ -4,7 +4,7 @@ A standalone, client-side C++ `.asi` port of the custom player title feature fro
 
 [![Tekken 8 Custom Player Title Showcase](assets/preview.png)](https://www.youtube.com/watch?v=PcXTQ-T8R5c)
 
-*▶ Click the preview above or the hyperlink here to [watch the full showcase video on YouTube](https://www.youtube.com/watch?v=PcXTQ-T8R5c).*
+*▶ Click the preview above or the hyperlink [here to watch the full showcase video on YouTube](https://www.youtube.com/watch?v=PcXTQ-T8R5c).*
 
 ## Features
 
