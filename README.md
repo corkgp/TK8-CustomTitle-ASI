@@ -24,7 +24,7 @@ A standalone, client-side C++ `.asi` port of the custom player title feature fro
 
 ## Installation
 
-1. Download `Ultimate-ASI-Loader-NoPDB_x64.zip` from the [Ultimate ASI Loader Releases](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases) page, extract `dinput8.dll`, and place it into your Tekken 8 binaries folder:
+1. Download `Ultimate-ASI-Loader-NoPDB_x64.zip` from the [Ultimate ASI Loader Releases](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases) page, extract `dinput8.dll`, and place it into your Tekken 8 Win64 binaries folder (where `Polaris-Win64-Shipping.exe` is located):
 
    ```
    <SteamLibrary>\steamapps\common\TEKKEN 8\Polaris\Binaries\Win64
