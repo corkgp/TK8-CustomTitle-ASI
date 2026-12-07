@@ -74,7 +74,7 @@ Place the following libraries in your project's include/library paths:
 
 2. Add the include and library paths for `MinHook`, `kiero`, `Dear ImGui` (including its `backends/` folder so `imgui_impl_win32.h` and `imgui_impl_dx12.h` resolve directly), and `CppSDK` in **Project Properties -> C/C++ -> General -> Additional Include Directories** and **Linker -> General -> Additional Library Directories**.
 
-3. Under **C/C++ -> Language**, set **C++ Language Standard** to **ISO C++17 Standard (`/std:c++17`)** (or newer).
+3. Under **C/C++ -> Language**, set **C++ Language Standard** to **ISO C++20 Standard (`/std:c++20`)** (or newer).
 
 4. Set the build configuration to **Release** and platform to **x64**.
 
