@@ -98,6 +98,7 @@ Place the following libraries in your project's include/library paths:
 
 * [**Tekken 8 HUD Disabler (ASI)**](https://github.com/corkgp/TK8-HudDisabler-ASI) — Hide or toggle individual Battle HUD, Replay, Loading Screen, Character Select, and Post-Match UI elements and announcer lines.
 * [**Tekken 8 Tranquility (ASI)**](https://github.com/corkgp/TK8-Tranquility-ASI) — Hide player names, ranks, title plates, Tekken Prowess, win streaks, and post-match rank UI.
+* [**Tekken 8 Welcome Announcer (ASI)**](https://github.com/corkgp/TK8-WelcomeAnnouncer-ASI) — Restores and plays the unused "Welcome to the King of Iron Fist Tournament" announcer voicelines on the Character Select screen.
 
 ## Credits
 
